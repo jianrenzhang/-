@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>tuwen</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #ffffff;
+      font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", sans-serif;
+    }
+    .stage {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 32px;
+      background: #ffffff;
+    }
+    .bubble {
+      max-width: 980px;
+      padding: 28px 40px;
+      border-radius: 28px;
+      background: #e7eef8;
+      color: #2c3340;
+      font-size: 56px;
+      line-height: 1.35;
+      font-weight: 500;
+      letter-spacing: 1px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="bubble" id="bubble"></div>
+  </div>
+  <script>
+    const slide = window.__SLIDE__;
+    document.getElementById("bubble").textContent = slide.text;
+  </script>
+</body>
+</html>

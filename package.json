@@ -1,0 +1,12 @@
+{
+  "name": "programmer-prompt-tuwen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-tuwen.mjs",
+    "build": "npm run render"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
