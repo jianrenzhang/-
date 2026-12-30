@@ -1,0 +1,5 @@
+node_modules/
+.playwright/
+*.log
+output/video/concat.txt
+output/video/frames/
