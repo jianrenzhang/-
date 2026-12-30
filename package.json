@@ -1,0 +1,14 @@
+{
+  "name": "programmer-prompt-tuwen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-tuwen.mjs",
+    "frames": "node scripts/render-video.mjs",
+    "video": "node scripts/make-video.mjs",
+    "build": "npm run render && npm run frames && npm run video"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
