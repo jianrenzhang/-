@@ -25,7 +25,7 @@
       display: flex;
       align-items: center;
       justify-content: flex-end;
-      padding: 80px 36px 40px;
+      padding: 80px 36px;
     }
     .bubble {
       max-width: 980px;
@@ -37,18 +37,6 @@
       line-height: 1.4;
       font-weight: 500;
       white-space: nowrap;
-    }
-    .composer {
-      margin: 0 28px 48px;
-      height: 112px;
-      border-radius: 28px;
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      display: flex;
-      align-items: center;
-      padding: 0 28px;
-      color: #b0b6c0;
-      font-size: 34px;
     }
   </style>
 </head>
@@ -62,7 +50,6 @@
         <div class="chat">
           <div class="bubble">${escapeHtml(scene.text)}</div>
         </div>
-        <div class="composer">发消息</div>
       </section>`;
     function escapeHtml(text) {
       return String(text)
