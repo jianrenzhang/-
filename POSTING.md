@@ -4,7 +4,7 @@
 
 成片：`output/video/programmer-prompt-douyin.mp4`
 
-视频从第一句聊天气泡直接开始。
+视频按一条条聊天截图来切，从第一句直接开始。
 
 ## 图文
 

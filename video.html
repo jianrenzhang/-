@@ -10,41 +10,45 @@
       width: 1080px;
       height: 1920px;
       overflow: hidden;
-      background: #f4f6f8;
+      background: #f3f4f6;
       font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", sans-serif;
     }
-    .frame {
+    .shot {
       width: 1080px;
       height: 1920px;
+      background: #f3f4f6;
       display: flex;
       flex-direction: column;
-      background: #f4f6f8;
     }
-    .top {
-      padding: 88px 64px 0;
-      color: #8b93a1;
-      font-size: 32px;
-      letter-spacing: 2px;
-    }
-    .stage {
+    .chat {
       flex: 1;
       display: flex;
       align-items: center;
-      justify-content: center;
-      padding: 40px 48px 80px;
+      justify-content: flex-end;
+      padding: 80px 36px 40px;
     }
     .bubble {
-      max-width: 960px;
-      padding: 32px 40px;
-      border-radius: 36px;
-      background: #e7eef8;
-      color: #2c3340;
-      font-size: 46px;
+      max-width: 980px;
+      padding: 26px 32px;
+      border-radius: 28px 28px 8px 28px;
+      background: #d9e8fb;
+      color: #1f2329;
+      font-size: 42px;
       line-height: 1.4;
       font-weight: 500;
-      white-space: pre-wrap;
-      word-break: break-word;
-      box-shadow: 0 10px 28px rgba(44, 51, 64, 0.06);
+      white-space: nowrap;
+    }
+    .composer {
+      margin: 0 28px 48px;
+      height: 112px;
+      border-radius: 28px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      display: flex;
+      align-items: center;
+      padding: 0 28px;
+      color: #b0b6c0;
+      font-size: 34px;
     }
   </style>
 </head>
@@ -54,11 +58,11 @@
     const scene = window.__SCENE__;
     const app = document.getElementById("app");
     app.innerHTML = `
-      <section class="frame">
-        <div class="top">${escapeHtml(scene.id)} / ${escapeHtml(scene.total)} · 我belike</div>
-        <div class="stage">
+      <section class="shot">
+        <div class="chat">
           <div class="bubble">${escapeHtml(scene.text)}</div>
         </div>
+        <div class="composer">发消息</div>
       </section>`;
     function escapeHtml(text) {
       return String(text)
