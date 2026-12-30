@@ -7,11 +7,12 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const slides = JSON.parse(fs.readFileSync(path.join(root, "tuwen.json"), "utf8"));
 const template = fs.readFileSync(path.join(root, "tuwen.html"), "utf8");
 const outDir = path.join(root, "output", "tuwen");
+fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 const browser = await chromium.launch({ channel: "msedge", headless: true });
 const page = await browser.newPage({
-  viewport: { width: 1200, height: 800 },
+  viewport: { width: 1800, height: 800 },
   deviceScaleFactor: 2,
 });
 

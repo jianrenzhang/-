@@ -9,23 +9,14 @@ const videoDir = path.join(root, "output", "video");
 fs.mkdirSync(videoDir, { recursive: true });
 
 const slides = JSON.parse(fs.readFileSync(path.join(root, "tuwen.json"), "utf8"));
-const files = [
-  "00-cover.png",
-  ...slides.map((slide) => `${slide.id}.png`),
-  "99-end.png",
-];
+const files = slides.map((slide) => `${slide.id}.png`);
 
 const listPath = path.join(videoDir, "concat.txt");
 const lines = [];
 for (const file of files) {
-  const duration = file.startsWith("00-")
-    ? 2.4
-    : file.startsWith("99-")
-      ? 2.4
-      : 1.9;
   const full = path.join(frameDir, file).replaceAll("\\", "/");
   lines.push(`file '${full}'`);
-  lines.push(`duration ${duration}`);
+  lines.push("duration 1.9");
 }
 const last = path.join(frameDir, files[files.length - 1]).replaceAll("\\", "/");
 lines.push(`file '${last}'`);

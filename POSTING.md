@@ -4,9 +4,11 @@
 
 成片：`output/video/programmer-prompt-douyin.mp4`
 
+视频从第一句聊天气泡直接开始。
+
 ## 图文
 
-按 `output/tuwen/01.png` 到 `13.png` 的顺序上传。
+按 `output/tuwen/` 里的图片文件名顺序上传。
 
 ## 标题
 

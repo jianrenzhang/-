@@ -7,13 +7,14 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const slides = JSON.parse(fs.readFileSync(path.join(root, "tuwen.json"), "utf8"));
 const template = fs.readFileSync(path.join(root, "video.html"), "utf8");
 const outDir = path.join(root, "output", "video", "frames");
+fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
-const frames = [
-  { kind: "cover", file: "00-cover.png" },
-  ...slides.map((slide) => ({ ...slide, kind: "bubble", file: `${slide.id}.png` })),
-  { kind: "end", file: "99-end.png" },
-];
+const frames = slides.map((slide) => ({
+  ...slide,
+  total: String(slides.length).padStart(2, "0"),
+  file: `${slide.id}.png`,
+}));
 
 const browser = await chromium.launch({ channel: "msedge", headless: true });
 const page = await browser.newPage({

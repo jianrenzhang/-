@@ -1,10 +1,10 @@
 # 程序员 AI 提示词抖音
 
-13 张裁切聊天气泡，外加竖屏成片。内容是后端让 AI 改前端时实际发出去的短指令。
+裁切聊天气泡图文，外加竖屏成片。内容是后端让 AI 改前端时实际发出去的短指令。视频从第一句聊天直接开始。
 
 ## 成品
 
-- 图文：`output/tuwen/01.png` 到 `output/tuwen/13.png`
+- 图文：`output/tuwen/01.png` 起，按文件名顺序
 - 视频：`output/video/programmer-prompt-douyin.mp4`
 - 规格：1080×1920，30fps
 - 发布文案：`POSTING.md`
