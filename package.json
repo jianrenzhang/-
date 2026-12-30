@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "render": "node scripts/render-tuwen.mjs",
-    "build": "npm run render"
+    "frames": "node scripts/render-video.mjs",
+    "video": "node scripts/make-video.mjs",
+    "build": "npm run render && npm run frames && npm run video"
   },
   "dependencies": {
     "playwright": "^1.66.1"
