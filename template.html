@@ -2,180 +2,61 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=1080, height=1920" />
-  <title>chat</title>
+  <title>bubble</title>
   <style>
-    :root {
-      --bg: #0b0d12;
-      --panel: #12151d;
-      --user: #2f6bff;
-      --ai: #1b2030;
-      --text: #f4f6fb;
-      --muted: #9aa3b5;
-      --line: #262c3b;
-      --accent: #ffd166;
-    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      width: 1080px;
-      height: 1920px;
+      width: var(--w);
+      height: var(--h);
       overflow: hidden;
-      background: var(--bg);
-      color: var(--text);
+      background: #f3f5f8;
       font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
     }
-    .phone {
-      width: 1080px;
-      height: 1920px;
-      display: flex;
-      flex-direction: column;
-      background:
-        radial-gradient(1200px 600px at 50% -10%, #1a2440 0%, transparent 60%),
-        var(--bg);
-    }
-    .status {
-      height: 72px;
-      padding: 22px 48px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: #d7dbe6;
-      font-size: 28px;
-      letter-spacing: 1px;
-    }
-    .banner {
-      margin: 8px 36px 0;
-      padding: 26px 30px;
-      border-radius: 24px;
-      background: linear-gradient(90deg, #ffb703, #fb8500);
-      color: #1a1204;
-      font-weight: 700;
-      font-size: 44px;
-      line-height: 1.3;
-      box-shadow: 0 12px 30px rgba(251, 133, 0, 0.28);
-    }
-    .banner small {
-      display: block;
-      font-size: 24px;
-      font-weight: 600;
-      opacity: 0.78;
-      margin-bottom: 6px;
-    }
-    .header {
-      margin: 22px 36px 0;
-      padding: 22px 26px;
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      background: rgba(18, 21, 29, 0.92);
+    .stage {
+      width: var(--w);
+      height: var(--h);
       display: flex;
       align-items: center;
-      gap: 18px;
-    }
-    .avatar {
-      width: 72px;
-      height: 72px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, #7c5cff, #2f6bff);
-      display: grid;
-      place-items: center;
-      font-size: 32px;
-      font-weight: 700;
-    }
-    .header h1 { font-size: 34px; }
-    .header p { color: var(--muted); font-size: 24px; margin-top: 4px; }
-    .chat {
-      flex: 1;
-      padding: 36px 36px 20px;
-      display: flex;
-      flex-direction: column;
       justify-content: center;
-      gap: 28px;
-      overflow: hidden;
+      padding: 80px;
+      background:
+        radial-gradient(900px 500px at 50% 0%, #ffffff 0%, transparent 70%),
+        #f3f5f8;
     }
-    .row { display: flex; }
-    .row.user { justify-content: flex-end; }
     .bubble {
-      max-width: 900px;
-      padding: 28px 32px;
-      border-radius: 32px;
-      font-size: 38px;
-      line-height: 1.5;
-      white-space: pre-wrap;
-      word-break: break-word;
-    }
-    .user .bubble {
-      background: var(--user);
-      border-bottom-right-radius: 8px;
-    }
-    .ai .bubble {
-      background: var(--ai);
-      border: 1px solid var(--line);
-      border-bottom-left-radius: 8px;
-    }
-    .who {
-      font-size: 26px;
-      color: var(--muted);
-      margin: 0 8px 10px;
-    }
-    .composer {
-      margin: 0 36px 42px;
-      padding: 22px 26px;
+      max-width: 860px;
+      padding: 28px 36px;
       border-radius: 28px;
-      border: 1px solid var(--line);
-      background: #151924;
-      color: #7d8698;
-      font-size: 30px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .send {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      background: var(--user);
-      color: white;
-      display: grid;
-      place-items: center;
-      font-size: 28px;
+      background: #d9e7fb;
+      color: #2c3340;
+      font-size: 52px;
+      line-height: 1.45;
+      box-shadow: 0 10px 28px rgba(70, 100, 150, 0.08);
     }
     .cover, .end {
-      width: 1080px;
-      height: 1920px;
-      padding: 120px 72px;
+      width: var(--w);
+      height: var(--h);
+      padding: 120px 88px;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      background:
-        radial-gradient(900px 700px at 80% 10%, #3a2a08 0%, transparent 55%),
-        radial-gradient(800px 600px at 10% 90%, #132044 0%, transparent 50%),
-        #090b10;
+      background: #f7f8fb;
+      color: #1d2330;
     }
     .kicker {
-      color: var(--accent);
+      color: #5b6b82;
       font-size: 34px;
-      letter-spacing: 6px;
       margin-bottom: 28px;
     }
-    .cover h1, .end h1 {
-      font-size: 92px;
-      line-height: 1.2;
+    h1 {
+      font-size: 78px;
+      line-height: 1.28;
       margin-bottom: 28px;
     }
-    .cover p, .end p {
+    p {
       font-size: 40px;
-      color: #d5dbe8;
-      line-height: 1.5;
-    }
-    .pill {
-      margin-top: 56px;
-      align-self: flex-start;
-      padding: 16px 28px;
-      border-radius: 999px;
-      background: #ffb703;
-      color: #1a1204;
-      font-size: 32px;
-      font-weight: 700;
+      color: #4b5568;
+      line-height: 1.55;
     }
   </style>
 </head>
@@ -184,44 +65,24 @@
   <script>
     const scene = window.__SCENE__;
     const app = document.getElementById("app");
+    document.documentElement.style.setProperty("--w", scene.width + "px");
+    document.documentElement.style.setProperty("--h", scene.height + "px");
     if (scene.kind === "cover") {
       app.innerHTML = `
         <section class="cover">
-          <div class="kicker">程序员日常</div>
-          <h1>我发给 AI 的<br/>那些对话</h1>
-          <p>每一张都是真实会发生的翻车现场。<br/>草台班子，从对话框开始。</p>
-          <div class="pill">36 连击 · 看到第几张破防</div>
+          <div class="kicker">程序员提示词现场</div>
+          <h1>你们程序员是不是<br/>很会写 AI 提示词？</h1>
+          <p>我 belike……<br/>下面全是我发给 AI 的原话。</p>
         </section>`;
     } else if (scene.kind === "end") {
       app.innerHTML = `
         <section class="end">
           <div class="kicker">未完待续</div>
-          <h1>你也有<br/>同款对话吗</h1>
-          <p>评论区甩出你发给 AI 的原话。<br/>下期继续剪草台班子现场。</p>
-          <div class="pill">点赞收藏，防止下次再被 AI 带跑</div>
+          <h1>你平时发给 AI<br/>的第一句是什么</h1>
+          <p>评论区甩出你的原话。<br/>看看谁的提示词更像在吵架。</p>
         </section>`;
     } else {
-      const turns = scene.turns.map((turn) => `
-        <div>
-          <div class="who" style="text-align:${turn.role === "user" ? "right" : "left"}">${turn.role === "user" ? "我" : "AI 助手"}</div>
-          <div class="row ${turn.role}">
-            <div class="bubble">${escapeHtml(turn.text)}</div>
-          </div>
-        </div>`).join("");
-      app.innerHTML = `
-        <section class="phone">
-          <div class="status"><span>23:47</span><span>加班中 · 5G</span></div>
-          <div class="banner"><small>${escapeHtml(scene.id)} / 36 · ${escapeHtml(scene.tag)}</small>${escapeHtml(scene.caption)}</div>
-          <div class="header">
-            <div class="avatar">AI</div>
-            <div>
-              <h1>AI 编程助手</h1>
-              <p>在线 · 正在一本正经地胡说八道</p>
-            </div>
-          </div>
-          <div class="chat">${turns}</div>
-          <div class="composer"><span>继续发给 AI…</span><div class="send">↑</div></div>
-        </section>`;
+      app.innerHTML = `<section class="stage"><div class="bubble">${escapeHtml(scene.text)}</div></section>`;
     }
     function escapeHtml(text) {
       return String(text)
