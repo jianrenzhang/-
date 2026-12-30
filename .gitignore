@@ -1,0 +1,5 @@
+output/previews/
+output/encoded_frames/
+output/*.wav
+__pycache__/
+*.pyc
