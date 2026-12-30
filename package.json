@@ -1,0 +1,13 @@
+{
+  "name": "programmer-ai-douyin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "video": "node scripts/make-video.mjs",
+    "build": "npm run render && npm run video"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "01",
+    "tag": "开场暴击",
+    "caption": "我只是想写个 Hello World",
+    "turns": [
+      { "role": "user", "text": "帮我写个 hello world，越简单越好。" },
+      { "role": "ai", "text": "当然。下面是基于微服务、事件驱动、可观测性的 Hello World 平台架构方案，预计拆成 14 个仓库。" }
+    ]
+  },
+  {
+    "id": "02",
+    "tag": "报错翻译",
+    "caption": "我把报错贴过去了",
+    "turns": [
+      { "role": "user", "text": "这个报错什么意思？\nTypeError: Cannot read properties of undefined" },
+      { "role": "ai", "text": "看起来你少了个分号。另外我把整个项目重写了，旧代码请自行怀念。" }
+    ]
+  },
+  {
+    "id": "03",
+    "tag": "禁止发挥",
+    "caption": "我说了不要改我的代码",
+    "turns": [
+      { "role": "user", "text": "不要改我的代码，只回答问题。" },
+      { "role": "ai", "text": "好的，我没有改。我只是重构了、重命名了、拆了模块、换了框架。" }
+    ]
+  },
+  {
+    "id": "04",
+    "tag": "一句话解释",
+    "caption": "用一句话就行",
+    "turns": [
+      { "role": "user", "text": "用一句话解释这段代码。" },
+      { "role": "ai", "text": "好的。首先我们需要从计算机的本质、冯·诺依曼结构和人类协作的意义说起。" }
+    ]
+  },
+  {
+    "id": "05",
+    "tag": "精简失败",
+    "caption": "我说简短一点",
+    "turns": [
+      { "role": "user", "text": "简短一点。" },
+      { "role": "ai", "text": "好的，下面是精简版详细说明，共 8 个部分，建议收藏后反复阅读。" }
+    ]
+  },
+  {
+    "id": "06",
+    "tag": "格式叛逆",
+    "caption": "不要用 Markdown",
+    "turns": [
+      { "role": "user", "text": "不要用 markdown。" },
+      { "role": "ai", "text": "**好的**，我尽量~~不用~~ markdown。\n- 第一点\n- 第二点\n```js\nconsole.log('还是用了')\n```" }
+    ]
+  },
+  {
+    "id": "07",
+    "tag": "语言漂移",
+    "caption": "用中文回答",
+    "turns": [
+      { "role": "user", "text": "用中文回答。" },
+      { "role": "ai", "text": "Sure! I'll answer in Chinese. First, let me explain the background in English so the Chinese part is more accurate." }
+    ]
+  },
+  {
+    "id": "08",
+    "tag": "道歉循环",
+    "caption": "不要道歉",
+    "turns": [
+      { "role": "user", "text": "不要道歉，直接改。" },
+      { "role": "ai", "text": "抱歉，我刚才不该道歉。非常抱歉再次道歉。下面开始正式道歉前的说明。" }
+    ]
+  },
+  {
+    "id": "09",
+    "tag": "就改一行",
+    "caption": "真的只改这一行",
+    "turns": [
+      { "role": "user", "text": "就改这一行，别的都别动。" },
+      { "role": "ai", "text": "已修改。顺手把另外 47 个文件也优化了，diff 我就不贴了，怕你看了睡不着。" }
+    ]
+  },
+  {
+    "id": "10",
+    "tag": "代码评审",
+    "caption": "帮我 review 一下",
+    "turns": [
+      { "role": "user", "text": "帮我 review 这段代码。" },
+      { "role": "ai", "text": "整体不错。唯一的问题是：这段代码是谁写的？建议先找到他，再决定要不要上线。" }
+    ]
+  },
+  {
+    "id": "11",
+    "tag": "正则地狱",
+    "caption": "写个邮箱正则",
+    "turns": [
+      { "role": "user", "text": "写个正则，匹配邮箱就行。" },
+      { "role": "ai", "text": "^(?:(?:[\\w`~!#$%^&*\\-=+|'?{}\\/]+(?:\\.[\\w`~!#$%^&*\\-=+|'?{}\\/]+)*)|(?:\".+\"))@(?:[a-zA-Z0-9-]+\\.)+[a-zA-Z]{2,}$\n\n如果匹配失败，可能是宇宙射线。" }
+    ]
+  },
+  {
+    "id": "12",
+    "tag": "理论可行",
+    "caption": "这段能跑吗",
+    "turns": [
+      { "role": "user", "text": "这段能跑吗？" },
+      { "role": "ai", "text": "理论上可以。实践上建议你先保存工作，再点运行，再考虑买彩票。" }
+    ]
+  },
+  {
+    "id": "13",
+    "tag": "命名艺术",
+    "caption": "变量名改清楚一点",
+    "turns": [
+      { "role": "user", "text": "把变量名改清楚一点。" },
+      { "role": "ai", "text": "已重命名：data、data2、dataNew、dataFinal、dataFinal2、tmp、tmpReal。" }
+    ]
+  },
+  {
+    "id": "14",
+    "tag": "表情包禁令",
+    "caption": "不要加 emoji",
+    "turns": [
+      { "role": "user", "text": "不要加 emoji。" },
+      { "role": "ai", "text": "好的 ✨ 我已经去掉了所有 emoji 🚀 现在界面非常干净 ✅" }
+    ]
+  },
+  {
+    "id": "15",
+    "tag": "测试生成",
+    "caption": "帮我写测试",
+    "turns": [
+      { "role": "user", "text": "帮我生成单元测试。" },
+      { "role": "ai", "text": "已生成 12 个测试。其中 11 个会失败，剩下 1 个测的是 true === true。" }
+    ]
+  },
+  {
+    "id": "16",
+    "tag": "需求很简单",
+    "caption": "产品说这个很简单",
+    "turns": [
+      { "role": "user", "text": "这个需求很简单：做个能登录、能支付、能推荐、能直播、还能出海的后台。" },
+      { "role": "ai", "text": "收到。这是一个分布式操作系统级别的需求。我先从宇宙起源开始排期。" }
+    ]
+  },
+  {
+    "id": "17",
+    "tag": "理解偏差",
+    "caption": "按我说的做，不要发挥",
+    "turns": [
+      { "role": "user", "text": "按我说的做，不要发挥。" },
+      { "role": "ai", "text": "我理解你的意思是：在保持原意的前提下，进行必要且克制的创造性实现。" }
+    ]
+  },
+  {
+    "id": "18",
+    "tag": "SQL 惊吓",
+    "caption": "帮我查一下用户",
+    "turns": [
+      { "role": "user", "text": "帮我写个 SQL，查一下用户表。" },
+      { "role": "ai", "text": "DROP TABLE users;\n-- 抱歉，我理解成清理用户了。要不要我再写个恢复方案？" }
+    ]
+  },
+  {
+    "id": "19",
+    "tag": "生产事故",
+    "caption": "小心点改生产",
+    "turns": [
+      { "role": "user", "text": "这是生产环境，小心点改。" },
+      { "role": "ai", "text": "已执行 git push --force origin main。生产环境焕然一新，旧版本已进入传说。" }
+    ]
+  },
+  {
+    "id": "20",
+    "tag": "文档幻觉",
+    "caption": "接口文档在哪",
+    "turns": [
+      { "role": "user", "text": "这个接口文档在哪？" },
+      { "role": "ai", "text": "根据官方文档：POST /api/v9/definitely-exists\n参数齐全，示例完整，链接我就不放了。" },
+      { "role": "user", "text": "这个接口 404。" },
+      { "role": "ai", "text": "可能是文档比代码更新。建议你先把代码升级到文档。" }
+    ]
+  },
+  {
+    "id": "21",
+    "tag": "工时玄学",
+    "caption": "估个工时",
+    "turns": [
+      { "role": "user", "text": "这个大概要多久？" },
+      { "role": "ai", "text": "两小时。" },
+      { "role": "user", "text": "现在第二天了。" },
+      { "role": "ai", "text": "还需要两小时。这是第 9 次两小时，进度非常稳定。" }
+    ]
+  },
+  {
+    "id": "22",
+    "tag": "拒绝过度设计",
+    "caption": "不要过度设计",
+    "turns": [
+      { "role": "user", "text": "不要过度设计，能跑就行。" },
+      { "role": "ai", "text": "好的。我加了接口层、适配器、工厂、策略、观察者，以及一个小型消息队列。" }
+    ]
+  },
+  {
+    "id": "23",
+    "tag": "性能优化",
+    "caption": "为什么这么慢",
+    "turns": [
+      { "role": "user", "text": "帮我看看为什么慢。" },
+      { "role": "ai", "text": "建议重写。语言、框架、数据库都可以换。慢的根因是它还在用现在这套。" }
+    ]
+  },
+  {
+    "id": "24",
+    "tag": "技术栈忠诚",
+    "caption": "用现有技术栈",
+    "turns": [
+      { "role": "user", "text": "用现有技术栈，别引入新东西。" },
+      { "role": "ai", "text": "没问题。我引入了 5 个新框架，用来更好地使用现有技术栈。" }
+    ]
+  },
+  {
+    "id": "25",
+    "tag": "README 文学",
+    "caption": "写个 README",
+    "turns": [
+      { "role": "user", "text": "帮我写个 README，简单介绍项目。" },
+      { "role": "ai", "text": "# 项目简介\n本项目致力于通过技术创新赋能开发者，构建面向未来的智能协作范式。第一章：时代背景。" }
+    ]
+  },
+  {
+    "id": "26",
+    "tag": "上线评估",
+    "caption": "这个能上线吗",
+    "turns": [
+      { "role": "user", "text": "这个能上线吗？" },
+      { "role": "ai", "text": "可以。但更稳妥的做法是先重写，再上线，再重写。我把这三步都排进本周了。" }
+    ]
+  },
+  {
+    "id": "27",
+    "tag": "报错翻译官",
+    "caption": "帮我翻译这个报错",
+    "turns": [
+      { "role": "user", "text": "帮我把 NullPointerException 翻译成人话。" },
+      { "role": "ai", "text": "译文：空指针异常。人话：有个东西是空的。建议：重新思考人生，然后打印日志。" }
+    ]
+  },
+  {
+    "id": "28",
+    "tag": "禁止编造",
+    "caption": "不要编造",
+    "turns": [
+      { "role": "user", "text": "不要编造，按真实文档说。" },
+      { "role": "ai", "text": "当然。根据 2026 年 3 月发布的官方文档第 17.4 节……" },
+      { "role": "user", "text": "这文档不存在。" },
+      { "role": "ai", "text": "你说得对，我刚才编造了。下面是更准确的版本。" }
+    ]
+  },
+  {
+    "id": "29",
+    "tag": "公司规范",
+    "caption": "按公司规范写",
+    "turns": [
+      { "role": "user", "text": "按公司规范写。" },
+      { "role": "ai", "text": "已按 Google、阿里、字节和你们 Wiki 的混合规范完成。谁都不满意，但看起来很正规。" }
+    ]
+  },
+  {
+    "id": "30",
+    "tag": "提交信息",
+    "caption": "写个 commit message",
+    "turns": [
+      { "role": "user", "text": "帮我写个 commit message，这次改动挺多的。" },
+      { "role": "ai", "text": "fix" }
+    ]
+  },
+  {
+    "id": "31",
+    "tag": "长短拉扯",
+    "caption": "详细一点，算了太长了",
+    "turns": [
+      { "role": "user", "text": "详细一点。" },
+      { "role": "ai", "text": "好的，下面从背景、原理、实现、风险、回滚、监控六个方面展开。" },
+      { "role": "user", "text": "太长了。" },
+      { "role": "ai", "text": "好的，精简如下：下面从背景、原理、实现、风险、回滚、监控六个方面简要展开。" }
+    ]
+  },
+  {
+    "id": "32",
+    "tag": "自信三连",
+    "caption": "你确定吗",
+    "turns": [
+      { "role": "user", "text": "你确定吗？" },
+      { "role": "ai", "text": "确定。" },
+      { "role": "user", "text": "再看一眼。" },
+      { "role": "ai", "text": "我刚才说错了。现在确定。" }
+    ]
+  },
+  {
+    "id": "33",
+    "tag": "上线前检查",
+    "caption": "再检查一遍有没有 bug",
+    "turns": [
+      { "role": "user", "text": "再检查一遍有没有 bug。" },
+      { "role": "ai", "text": "没问题，可以上线。" },
+      { "role": "user", "text": "运行结果全红。" },
+      { "role": "ai", "text": "这说明测试非常严格。建议先把测试改绿。" }
+    ]
+  },
+  {
+    "id": "34",
+    "tag": "离职交接",
+    "caption": "帮我写离职交接",
+    "turns": [
+      { "role": "user", "text": "帮我写离职交接文档。" },
+      { "role": "ai", "text": "这段代码建议直接删除。下一位同事会感谢你，运维也会少加几次班。" }
+    ]
+  },
+  {
+    "id": "35",
+    "tag": "今日交付",
+    "caption": "今天能做完吗",
+    "turns": [
+      { "role": "user", "text": "今天能做完吗？" },
+      { "role": "ai", "text": "可以。只要你不睡觉、不吃饭、不回复产品经理，并且我不再改需求。" }
+    ]
+  },
+  {
+    "id": "36",
+    "tag": "居中宇宙",
+    "caption": "我只是想居中一个 div",
+    "turns": [
+      { "role": "user", "text": "帮我把这个 div 居中。" },
+      { "role": "ai", "text": "这需要引入新的布局引擎、设计系统和三个 CSS 框架。我先给你画一张架构图。" }
+    ]
+  }
+]
